@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 pragma solidity 0.8.26;
 
 import {VaultBaseV3} from "./flap/VaultBaseV3.sol";

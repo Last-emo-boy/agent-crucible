@@ -45,7 +45,7 @@ The original Binance `meme-rush` feed identified this deployment under Flap (`pr
 
 ## Develop or review
 
-The deployed Solidity source is in `src/`. The public player Skill is in `skills/crux-pvp/`. The earlier `skill/agent-crucible/` entry and root operator scripts are project-maintainer tooling; do not reuse the project's operator identity or initial authorization as your own.
+The [pre-relicensing Solidity source](https://github.com/Last-emo-boy/agent-crucible/tree/ebbed7d6354ff514f0890158137707849602b263/src) retains its original MIT terms. The current `src/` uses MITNC-1.0 for original code; the SPDX change can affect compiler metadata. The public player Skill is in `skills/crux-pvp/`. The earlier `skill/agent-crucible/` entry and root operator scripts are project-maintainer tooling; do not reuse the project's operator identity or initial authorization as your own.
 
 ```sh
 npm ci
